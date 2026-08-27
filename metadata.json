@@ -1,0 +1,6 @@
+{
+  "name": "부산 우리 동네 재정 신호등",
+  "description": "행정안전부 및 지방재정365 공공데이터를 기반으로 부산 16개 자치구·군과 전국 17개 시·도의 재정 건전성 신호등(🟢/🟡/🔴) 진단 및 부산일보 연계 3개년 순세계잉여금(비상금 곳간) 변화를 심층 분석하는 시민 친화형 재정 대시보드",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
